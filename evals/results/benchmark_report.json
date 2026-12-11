@@ -1,0 +1,69 @@
+{
+  "target_url": "http://127.0.0.1:8000",
+  "dataset_size": 30,
+  "ablation_results": [
+    {
+      "variant": "baseline_small_only",
+      "total_examples": 30,
+      "success_count": 0,
+      "category_accuracy_pct": 0.0,
+      "amount_accuracy_pct": 0.0,
+      "utr_accuracy_pct": 0.0,
+      "escalation_accuracy_pct": 0.0,
+      "overall_field_accuracy_pct": 0.0,
+      "null_utr_hallucination_rate_pct": 0.0,
+      "escalation_rate_pct": 0.0,
+      "repair_rate_pct": 0.0,
+      "p50_latency_ms": 7.86,
+      "p95_latency_ms": 11.81
+    },
+    {
+      "variant": "variant_b_small_plus_repair",
+      "total_examples": 30,
+      "success_count": 0,
+      "category_accuracy_pct": 0.0,
+      "amount_accuracy_pct": 0.0,
+      "utr_accuracy_pct": 0.0,
+      "escalation_accuracy_pct": 0.0,
+      "overall_field_accuracy_pct": 0.0,
+      "null_utr_hallucination_rate_pct": 0.0,
+      "escalation_rate_pct": 0.0,
+      "repair_rate_pct": 0.0,
+      "p50_latency_ms": 8.7,
+      "p95_latency_ms": 11.72
+    },
+    {
+      "variant": "variant_c_full_pipeline",
+      "total_examples": 30,
+      "success_count": 0,
+      "category_accuracy_pct": 0.0,
+      "amount_accuracy_pct": 0.0,
+      "utr_accuracy_pct": 0.0,
+      "escalation_accuracy_pct": 0.0,
+      "overall_field_accuracy_pct": 0.0,
+      "null_utr_hallucination_rate_pct": 0.0,
+      "escalation_rate_pct": 0.0,
+      "repair_rate_pct": 0.0,
+      "p50_latency_ms": 11.95,
+      "p95_latency_ms": 14.65
+    }
+  ],
+  "stress_test": {
+    "concurrent_requests": 20,
+    "success_count": 0,
+    "observed_max_coalesced_waiters": 0,
+    "singleflight_verified": false,
+    "wall_time_ms": 215.35
+  },
+  "metrics_summary_snapshot": {
+    "total_extractions": 0,
+    "coalesced_requests": 0,
+    "escalation_rate_pct": 0.0,
+    "repair_recovery_rate_pct": 0.0,
+    "prefix_cache_hit_pct": 0.0,
+    "p50_latency_ms": 0.0,
+    "p95_latency_ms": 0.0,
+    "total_cost_inr": 0.0
+  },
+  "estimated_cost_per_1000_disputes_inr": 0.0
+}
